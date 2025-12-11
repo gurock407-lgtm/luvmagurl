@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>ขอเป็นแฟนได้ไหม</title>
+    <style>
+        body {
+            background: #ffe6ea;
+            font-family: "Kanit", sans-serif;
+            text-align: center;
+            padding-top: 70px;
+        }
+        .box {
+            background: white;
+            width: 350px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #ff4e78;
+        }
+        p {
+            font-size: 18px;
+            color: #444;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background: #ff4e78;
+            color: white;
+            border-radius: 10px;
+            text-decoration: none;
+            font-size: 18px;
+            transition: 0.2s;
+        }
+        .btn:hover {
+            background: #e23c66;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        <h1>เป็นแฟนกันนะ 💖</h1>
+        <p>เราชอบเธอมาสักพักแล้ว และอยากดูแลเธอแบบนี้ไปเรื่อย ๆ<br>
+        เธออยากเป็นแฟนกับเราไหม?</p>
+        <a class="btn" href="#">ตกลง ❤️</a>
+    </div>
+
+</body>
+</html>
